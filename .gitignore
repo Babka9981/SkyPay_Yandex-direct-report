@@ -1,0 +1,6 @@
+.secrets/*.env
+!.secrets/*.env.example
+runtime/
+*.log
+__pycache__/
+*.py[cod]
